@@ -15,7 +15,8 @@ const port = process.env.PORT || 5000;
 
 app.use(
   cors({
-    origin: ["http://localhost:5173", "http://localhost:5174"],
+    origin: ["http://localhost:5173", "http://localhost:5174", "https://onedrop-clientside.netlify.app/",
+      "https://one-drop-client-side-9tzj.vercel.app/",],
     credentials: true,
   })
 );
